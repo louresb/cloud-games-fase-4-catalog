@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # FIAP Cloud Games - Catalog - Fase 4
 
 ## Microsserviço de Catálogo (CatalogAPI)
